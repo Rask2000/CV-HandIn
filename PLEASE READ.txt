@@ -1,0 +1,2 @@
+Only the hand_tracker.py inside the CV folder (path: SysM0-1/NewProject/CV) is relevant to this hand in.
+Everything else is heavily AI helped code to be able to quickly sketch out a bad sketch of a DSP idea i had, so that i could use it for this project. Small things are in the C++ scripts in CV, but its more so handling the data from the handtracking than CV.
